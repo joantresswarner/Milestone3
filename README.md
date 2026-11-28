@@ -1,13 +1,13 @@
 # Joantress Portfolio
 
-Upload index.html, projects.html, about.html, style.css, and contact.js to the root of milestone2 on main, replacing the old files.
+This portfolio is stored in the root of the Milestone3 repository on the main branch.
 
 ## Enable GitHub Pages
 
 1. Open repository Settings → Pages.
 2. Choose Deploy from a branch under Build and deployment.
 3. Select main and / (root), then Save.
-4. Wait for deployment, then open https://joantresswarner.github.io/milestone2/ and check all three pages.
+4. Wait for deployment, then open https://joantresswarner.github.io/Milestone3/ and check all three pages.
 
 ## Responsive layout
 
@@ -49,6 +49,12 @@ I checked these palette pairs with the [WebAIM Contrast Checker](https://webaim.
 White button text on teal has the same 6.66:1 ratio, and white button text on navy hover backgrounds has the same 14.43:1 ratio because contrast is symmetric.
 The slate form borders and teal focus indicators also exceed the 3:1 requirement for identifying controls on their adjacent backgrounds.
 Pale decorative card borders do not communicate errors or identify form controls.
+
+## JavaScript interactions
+
+- The Home page has a keyboard-accessible button that shows and hides my current goals without reloading the page. The script uses `querySelector` and `addEventListener` and updates `aria-expanded`.
+- The About page contact form prevents invalid submission, places accessible errors in the page, links the error summary to each field, and clears errors as the user corrects them.
+- The About page uses `fetch()` to load a live public GitHub profile card. It displays a readable error message if the request fails.
 
 ## Contact form behavior
 
