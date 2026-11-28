@@ -112,3 +112,30 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-
 .error-summary a { color: var(--error); }
 .form-status:not(:empty) { margin-top: 24px; padding: 16px; border: 2px solid var(--accent); background: var(--white); color: var(--ink); }
 [hidden] { display: none !important; }
+
+
+/* JavaScript interaction and live profile styles. */
+.about-preview .button { justify-self: start; }
+#goals-details { align-self: start; }
+.profile-panel { margin-bottom: 48px; }
+.github-profile-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+}
+.github-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+}
+.github-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 16px 0;
+}
+.github-error {
+  color: var(--error);
+  font-weight: 700;
+}
