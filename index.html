@@ -103,12 +103,32 @@
 
         <section aria-labelledby="about-preview">
           <div class="about-preview">
-            <h2 id="about-preview">About Me</h2>
-            <p>
-              I'm a creative thinker with a passion for design, problem-solving,
-              and building meaningful work that connects people with ideas in a
-              compelling way.
-            </p>
+            <div class="stack">
+              <h2 id="about-preview">About Me</h2>
+              <p>
+                I'm a creative thinker with a passion for design, problem-solving,
+                and building meaningful work that connects people with ideas in a
+                compelling way.
+              </p>
+              <button
+                id="goals-toggle"
+                class="button secondary"
+                type="button"
+                aria-expanded="false"
+                aria-controls="goals-details"
+              >
+                Show my goals
+              </button>
+            </div>
+
+            <div id="goals-details" class="panel stack" hidden>
+              <h3>My Current Goals</h3>
+              <ul class="skill-list">
+                <li>Build stronger HTML, CSS, and JavaScript skills</li>
+                <li>Create websites that are easy for everyone to use</li>
+                <li>Prepare for a career in information technology</li>
+              </ul>
+            </div>
           </div>
         </section>
       </div>
@@ -127,5 +147,6 @@
         </nav>
       </div>
     </footer>
+    <script src="site.js" defer></script>
   </body>
 </html>
