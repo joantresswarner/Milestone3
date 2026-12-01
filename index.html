@@ -101,6 +101,60 @@
           </div>
         </section>
 
+        <section class="interaction-section" aria-labelledby="interaction-heading">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">JavaScript practice</p>
+              <h2 id="interaction-heading">Try the Page Interactions</h2>
+            </div>
+            <p>Type a name to change the preview, then add topics to the learning list.</p>
+          </div>
+
+          <div class="interaction-grid">
+            <div class="panel stack">
+              <h3>Live Style Preview</h3>
+              <div class="form-field">
+                <label for="preview-name">Type your name</label>
+                <input
+                  id="preview-name"
+                  type="text"
+                  maxlength="40"
+                  autocomplete="name"
+                  aria-describedby="preview-help"
+                />
+                <p id="preview-help" class="field-hint">
+                  The preview changes style while you type.
+                </p>
+              </div>
+              <p id="style-preview" class="style-preview" aria-live="polite">
+                Start typing to highlight this message.
+              </p>
+            </div>
+
+            <div class="panel stack">
+              <h3>My Learning List</h3>
+              <form id="learning-form" class="learning-form">
+                <div class="form-field">
+                  <label for="learning-item">Topic to learn</label>
+                  <input
+                    id="learning-item"
+                    type="text"
+                    maxlength="60"
+                    placeholder="Example: JavaScript arrays"
+                    required
+                    aria-describedby="learning-status"
+                  />
+                </div>
+                <button class="button" type="submit">Add topic</button>
+              </form>
+              <p id="learning-status" class="field-hint" role="status" aria-live="polite">
+                Add a topic to begin your list.
+              </p>
+              <ul id="learning-list" class="learning-list"></ul>
+            </div>
+          </div>
+        </section>
+
         <section aria-labelledby="about-preview">
           <div class="about-preview">
             <div class="stack">

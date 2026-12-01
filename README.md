@@ -53,6 +53,8 @@ Pale decorative card borders do not communicate errors or identify form controls
 ## JavaScript interactions
 
 - The Home page has a keyboard-accessible button that shows and hides my current goals without reloading the page. The script uses `querySelector` and `addEventListener` and updates `aria-expanded`.
+- The Home page live preview listens for the input event. It updates the message and adds or removes an `is-active` class in real time as the user types.
+- The Home page learning list uses `createElement` and `appendChild` to add new topics. Each topic also has a keyboard-accessible Remove button.
 - The About page contact form prevents invalid submission, places accessible errors in the page, links the error summary to each field, and clears errors as the user corrects them.
 - The About page uses `fetch()` to load a live public GitHub profile card. It displays a readable error message if the request fails.
 

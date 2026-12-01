@@ -13,6 +13,62 @@ if (goalsToggle) {
   });
 }
 
+// Change the preview's content and CSS class in real time as the user types.
+const previewName = document.querySelector("#preview-name");
+const stylePreview = document.querySelector("#style-preview");
+if (previewName && stylePreview) {
+  previewName.addEventListener("input", () => {
+    const name = previewName.value.trim();
+    stylePreview.classList.toggle("is-active", name.length > 0);
+    stylePreview.textContent = name
+      ? `Welcome, ${name}! Your preview is active.`
+      : "Start typing to highlight this message.";
+  });
+}
+
+// Add learning topics to the page and give every item a remove button.
+const learningForm = document.querySelector("#learning-form");
+if (learningForm) {
+  const learningInput = document.querySelector("#learning-item");
+  const learningList = document.querySelector("#learning-list");
+  const learningStatus = document.querySelector("#learning-status");
+
+  learningForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const topic = learningInput.value.trim();
+
+    if (!topic) {
+      learningStatus.textContent = "Enter a topic before adding it.";
+      learningInput.focus();
+      return;
+    }
+
+    const listItem = document.createElement("li");
+    const topicText = document.createElement("span");
+    const removeButton = document.createElement("button");
+
+    topicText.textContent = topic;
+    removeButton.type = "button";
+    removeButton.className = "remove-item";
+    removeButton.textContent = "Remove";
+    removeButton.setAttribute("aria-label", `Remove ${topic}`);
+
+    removeButton.addEventListener("click", () => {
+      listItem.remove();
+      learningStatus.textContent = `${topic} was removed.`;
+      learningInput.focus();
+    });
+
+    listItem.appendChild(topicText);
+    listItem.appendChild(removeButton);
+    learningList.appendChild(listItem);
+
+    learningStatus.textContent = `${topic} was added.`;
+    learningInput.value = "";
+    learningInput.focus();
+  });
+}
+
 // Load a live profile card from the GitHub public API.
 const githubProfile = document.querySelector("#github-profile");
 if (githubProfile) {
