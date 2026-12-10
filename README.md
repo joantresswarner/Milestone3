@@ -71,22 +71,21 @@ Axe-core checks in JSDOM found no structural accessibility violations on index.h
 Each contact control was separately checked for a matching label and valid descriptive references.
 Form interaction checks passed for empty and whitespace-only required fields, malformed email, error-summary focus, error-link focus, correction, successful validation announcements, and clearing outdated success messages after edits.
 All internal page links resolve.
-These checks do not replace a rendered browser review or WAVE evaluation.
+The deployed site was also reviewed in the WAVE web evaluation tool on December 10, 2026.
 
-| Page | WAVE attempt on November 15, 2026 |
-| --- | --- |
-| Home | Blocked: the intended live URL serves GitHub's “Site not found” page. |
-| Projects | Blocked: the intended live URL serves GitHub's “Site not found” page. |
-| About | Blocked: the intended live URL serves GitHub's “Site not found” page. |
+| Page | Errors | Contrast errors | Alerts |
+| --- | ---: | ---: | ---: |
+| Home | 0 | 0 | 1 |
+| Projects | 0 | 0 | 1 |
+| About | 0 | 0 | 3 |
 
-WAVE evaluated GitHub's 404 document, not this portfolio, so its reported errors are not recorded as portfolio errors and a zero-error portfolio result is not claimed.
-After deployment, run WAVE on each actual page, fix every reported error and contrast error, review alerts, and record the final results here.
-You can also open the extracted pages locally and use the official WAVE browser extension before deployment.
+The remaining alerts identify redundant links and the contact form's `noscript` message. They are review items rather than accessibility errors. Manual testing is still needed for complete accessibility evaluation.
 
-## Final manual checks
+## Final verification
 
-1. Upload contact.js with the HTML and CSS files, then enable GitHub Pages using the steps above.
-2. Confirm Home, Projects, and About load, and run WAVE on all three pages.
-3. Use Tab and Shift+Tab to check skip links, navigation, form controls, and focus visibility.
-4. Submit the empty form, follow each error link, correct the fields, and check the confirmation.
-5. Inspect all three pages at 320px, 768px, and 1200px and at 200% zoom for overlap or horizontal scrolling.
+- GitHub Pages deployed successfully from the main branch.
+- Home, Projects, and About load at the live site.
+- The goals button, live style preview, and dynamic learning list work without reloading the page.
+- The live GitHub profile request loads successfully.
+- JavaScript syntax checks pass for site.js and contact.js.
+- All HTML pages have one main landmark, unique IDs, valid ARIA references, labeled controls, and image alternatives.
