@@ -15,7 +15,7 @@ This portfolio is stored in the root of the Milestone3 repository on the main br
 - From 768px: two project columns, horizontal header.
 - From 1024px: three project columns, split hero, two-column about page.
 
-All pages load style.css and Google Fonts (Space Grotesk and DM Sans). Google Fonts require an internet connection; local fallbacks are provided. Project cards remain labeled placeholders until real work is added.
+All pages load style.css and Google Fonts (Space Grotesk and DM Sans). Google Fonts require an internet connection; local fallbacks are provided. The project cards describe the responsive, accessible, and interactive work demonstrated in this portfolio.
 
 ## Accessibility fixes
 

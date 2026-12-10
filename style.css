@@ -55,6 +55,8 @@ section { padding-block: 48px; }
 .card-body { padding: 24px; }
 .card-body > * + * { margin-top: 16px; }
 .card-body p { color: var(--muted); }
+.project-details { margin: 16px 0 0; padding-left: 24px; color: var(--ink); }
+.project-details li + li { margin-top: 8px; }
 .tag { display: inline-block; font-size: .75rem; font-weight: 700; color: var(--accent); letter-spacing: .08em; text-transform: uppercase; }
 .about-preview { border-top: 1px solid var(--line); display: grid; gap: 24px; }
 .page-intro { padding-bottom: 24px; }
